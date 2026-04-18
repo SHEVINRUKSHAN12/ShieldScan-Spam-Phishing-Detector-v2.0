@@ -273,4 +273,4 @@ On first startup, a default admin account is created from `ADMIN_*` environment 
 
 ## Author
 
-- **SHEVIN** (`it22908124@my.sliit.lk`)
+- **SHEVIN** (`shevinrukshan12@gmail.com`)
